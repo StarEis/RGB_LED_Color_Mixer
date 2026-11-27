@@ -1,0 +1,1111 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x97E7E96B1E774F5B",
+      "device": "xc7z020clg400-1",
+      "gen_directory": "../../../../RGB_LED_Color_Mixer.gen/sources_1/bd/Color_mixer_top",
+      "name": "Color_mixer_top",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "color_mixer_controll_0": "",
+      "clk_wiz_0": "",
+      "ilconcat_0": "",
+      "ilslice_0": "",
+      "ilslice_1": "",
+      "debouncer_0": "",
+      "debouncer_1": "",
+      "debouncer_2": "",
+      "debouncer_3": "",
+      "debouncer_4": "",
+      "edge_detect_0": "",
+      "debouncer_5": "",
+      "edge_detect_1": "",
+      "debouncer_6": "",
+      "edge_detect_2": "",
+      "pwm_gen_0": "",
+      "pwm_gen_1": "",
+      "pwm_gen_2": "",
+      "debouncer_7": ""
+    },
+    "ports": {
+      "clk_in1_0": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "Color_mixer_top_clk_in1_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "Mode_switch": {
+        "direction": "I",
+        "left": "1",
+        "right": "0"
+      },
+      "limit_duty_switch": {
+        "direction": "I"
+      },
+      "gamma_reduction_switch": {
+        "direction": "I"
+      },
+      "Red_btn": {
+        "direction": "I"
+      },
+      "Green_btn": {
+        "direction": "I"
+      },
+      "Blue_btn": {
+        "direction": "I"
+      },
+      "Red_o": {
+        "direction": "O"
+      },
+      "Green_o": {
+        "direction": "O"
+      },
+      "Blue_o": {
+        "direction": "O"
+      },
+      "status_leds": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "rst_current": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "color_mixer_controll_0": {
+        "vlnv": "xilinx.com:module_ref:color_mixer_controller:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_color_mixer_controll_0_0",
+        "xci_path": "ip\\Color_mixer_top_color_mixer_controll_0_0\\Color_mixer_top_color_mixer_controll_0_0.xci",
+        "inst_hier_path": "color_mixer_controll_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "color_mixer_controller",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "mode_i": {
+            "direction": "I",
+            "left": "1",
+            "right": "0",
+            "parameters": {
+              "PortWidth": {
+                "value": "2",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "limit_duty_i": {
+            "direction": "I"
+          },
+          "gamma_correction_i": {
+            "direction": "I"
+          },
+          "red_i": {
+            "direction": "I"
+          },
+          "green_i": {
+            "direction": "I"
+          },
+          "blue_i": {
+            "direction": "I"
+          },
+          "rst_pattern_i": {
+            "direction": "I"
+          },
+          "red_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "green_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "blue_o": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "status_o": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      },
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "17",
+        "xci_name": "Color_mixer_top_clk_wiz_0_0",
+        "xci_path": "ip\\Color_mixer_top_clk_wiz_0_0\\Color_mixer_top_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "80.0"
+          },
+          "CLKOUT1_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "125.031"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "104.065"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "125.000"
+          },
+          "CLKOUT2_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT3_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT4_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT5_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT6_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT7_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLK_IN1_BOARD_INTERFACE": {
+            "value": "sys_clock"
+          },
+          "MMCM_BANDWIDTH": {
+            "value": "OPTIMIZED"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "7"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "8.000"
+          },
+          "MMCM_CLKIN2_PERIOD": {
+            "value": "10.0"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "7"
+          },
+          "MMCM_COMPENSATION": {
+            "value": "ZHOLD"
+          },
+          "MMCM_DIVCLK_DIVIDE": {
+            "value": "1"
+          },
+          "PRIMITIVE": {
+            "value": "PLL"
+          }
+        }
+      },
+      "ilconcat_0": {
+        "vlnv": "xilinx.com:inline_hdl:ilconcat:1.0",
+        "parameters": {
+          "IN0_WIDTH": {
+            "value": "1",
+            "value_src": "propagated",
+            "value_mode": "auto"
+          },
+          "IN1_WIDTH": {
+            "value": "1",
+            "value_src": "propagated",
+            "value_mode": "auto"
+          }
+        }
+      },
+      "ilslice_0": {
+        "vlnv": "xilinx.com:inline_hdl:ilslice:1.0",
+        "parameters": {
+          "DIN_WIDTH": {
+            "value": "2"
+          }
+        }
+      },
+      "ilslice_1": {
+        "vlnv": "xilinx.com:inline_hdl:ilslice:1.0",
+        "parameters": {
+          "DIN_TO": {
+            "value": "1"
+          },
+          "DIN_WIDTH": {
+            "value": "2"
+          },
+          "DOUT_WIDTH": {
+            "value": "1"
+          }
+        }
+      },
+      "debouncer_0": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_0_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_0_0\\Color_mixer_top_debouncer_0_0.xci",
+        "inst_hier_path": "debouncer_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_1": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_1_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_1_0\\Color_mixer_top_debouncer_1_0.xci",
+        "inst_hier_path": "debouncer_1",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I",
+            "parameters": {
+              "PortWidth": {
+                "value": "1",
+                "value_src": "user_prop"
+              }
+            }
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_2": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_2_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_2_0\\Color_mixer_top_debouncer_2_0.xci",
+        "inst_hier_path": "debouncer_2",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_3": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_0_1",
+        "xci_path": "ip\\Color_mixer_top_debouncer_0_1\\Color_mixer_top_debouncer_0_1.xci",
+        "inst_hier_path": "debouncer_3",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_4": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_4_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_4_0\\Color_mixer_top_debouncer_4_0.xci",
+        "inst_hier_path": "debouncer_4",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "edge_detect_0": {
+        "vlnv": "xilinx.com:module_ref:edge_detect:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_edge_detect_0_0",
+        "xci_path": "ip\\Color_mixer_top_edge_detect_0_0\\Color_mixer_top_edge_detect_0_0.xci",
+        "inst_hier_path": "edge_detect_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "edge_detect",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "signal_i": {
+            "direction": "I"
+          },
+          "posedge_o": {
+            "direction": "O"
+          },
+          "negedge_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_5": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_4_1",
+        "xci_path": "ip\\Color_mixer_top_debouncer_4_1\\Color_mixer_top_debouncer_4_1.xci",
+        "inst_hier_path": "debouncer_5",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "edge_detect_1": {
+        "vlnv": "xilinx.com:module_ref:edge_detect:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_edge_detect_0_1",
+        "xci_path": "ip\\Color_mixer_top_edge_detect_0_1\\Color_mixer_top_edge_detect_0_1.xci",
+        "inst_hier_path": "edge_detect_1",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "edge_detect",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "signal_i": {
+            "direction": "I"
+          },
+          "posedge_o": {
+            "direction": "O"
+          },
+          "negedge_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_6": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_5_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_5_0\\Color_mixer_top_debouncer_5_0.xci",
+        "inst_hier_path": "debouncer_6",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "edge_detect_2": {
+        "vlnv": "xilinx.com:module_ref:edge_detect:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_edge_detect_1_0",
+        "xci_path": "ip\\Color_mixer_top_edge_detect_1_0\\Color_mixer_top_edge_detect_1_0.xci",
+        "inst_hier_path": "edge_detect_2",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "edge_detect",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "signal_i": {
+            "direction": "I"
+          },
+          "posedge_o": {
+            "direction": "O"
+          },
+          "negedge_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "pwm_gen_0": {
+        "vlnv": "xilinx.com:module_ref:pwm_gen:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_pwm_gen_0_0",
+        "xci_path": "ip\\Color_mixer_top_pwm_gen_0_0\\Color_mixer_top_pwm_gen_0_0.xci",
+        "inst_hier_path": "pwm_gen_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "pwm_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "pwm_rate_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "pwm_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "pwm_gen_1": {
+        "vlnv": "xilinx.com:module_ref:pwm_gen:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_pwm_gen_0_3",
+        "xci_path": "ip\\Color_mixer_top_pwm_gen_0_3\\Color_mixer_top_pwm_gen_0_3.xci",
+        "inst_hier_path": "pwm_gen_1",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "pwm_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "pwm_rate_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "pwm_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "pwm_gen_2": {
+        "vlnv": "xilinx.com:module_ref:pwm_gen:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_pwm_gen_0_4",
+        "xci_path": "ip\\Color_mixer_top_pwm_gen_0_4\\Color_mixer_top_pwm_gen_0_4.xci",
+        "inst_hier_path": "pwm_gen_2",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "pwm_gen",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "pwm_rate_i": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "pwm_o": {
+            "direction": "O"
+          }
+        }
+      },
+      "debouncer_7": {
+        "vlnv": "xilinx.com:module_ref:debouncer:1.0",
+        "ip_revision": "1",
+        "xci_name": "Color_mixer_top_debouncer_7_0",
+        "xci_path": "ip\\Color_mixer_top_debouncer_7_0\\Color_mixer_top_debouncer_7_0.xci",
+        "inst_hier_path": "debouncer_7",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debouncer",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk_i": {
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "/clk_wiz_0_clk_out1",
+                "value_src": "ip_prop"
+              }
+            }
+          },
+          "rst_n_i": {
+            "direction": "I"
+          },
+          "btn_i": {
+            "direction": "I"
+          },
+          "btn_o": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "Din_0_1": {
+        "ports": [
+          "Mode_switch",
+          "ilslice_0/Din",
+          "ilslice_1/Din"
+        ]
+      },
+      "btn_i_0_1": {
+        "ports": [
+          "limit_duty_switch",
+          "debouncer_2/btn_i"
+        ]
+      },
+      "btn_i_0_2": {
+        "ports": [
+          "Red_btn",
+          "debouncer_4/btn_i"
+        ]
+      },
+      "btn_i_0_3": {
+        "ports": [
+          "Green_btn",
+          "debouncer_5/btn_i"
+        ]
+      },
+      "btn_i_0_4": {
+        "ports": [
+          "Blue_btn",
+          "debouncer_6/btn_i"
+        ]
+      },
+      "btn_i_0_5": {
+        "ports": [
+          "rst_current",
+          "debouncer_7/btn_i"
+        ]
+      },
+      "btn_i_1_1": {
+        "ports": [
+          "gamma_reduction_switch",
+          "debouncer_3/btn_i"
+        ]
+      },
+      "clk_in1_0_1": {
+        "ports": [
+          "clk_in1_0",
+          "clk_wiz_0/clk_in1"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "debouncer_0/clk_i",
+          "debouncer_1/clk_i",
+          "edge_detect_0/clk_i",
+          "edge_detect_1/clk_i",
+          "debouncer_6/clk_i",
+          "debouncer_5/clk_i",
+          "debouncer_3/clk_i",
+          "debouncer_2/clk_i",
+          "edge_detect_2/clk_i",
+          "debouncer_4/clk_i",
+          "pwm_gen_0/clk_i",
+          "pwm_gen_1/clk_i",
+          "pwm_gen_2/clk_i",
+          "color_mixer_controll_0/clk_i",
+          "debouncer_7/clk_i"
+        ]
+      },
+      "clk_wiz_0_locked": {
+        "ports": [
+          "clk_wiz_0/locked",
+          "debouncer_0/rst_n_i",
+          "debouncer_1/rst_n_i",
+          "debouncer_6/rst_n_i",
+          "debouncer_5/rst_n_i",
+          "debouncer_4/rst_n_i",
+          "debouncer_2/rst_n_i",
+          "debouncer_3/rst_n_i",
+          "edge_detect_1/rst_n_i",
+          "edge_detect_2/rst_n_i",
+          "edge_detect_0/rst_n_i",
+          "pwm_gen_0/rst_n_i",
+          "pwm_gen_2/rst_n_i",
+          "pwm_gen_1/rst_n_i",
+          "color_mixer_controll_0/rst_n_i",
+          "debouncer_7/rst_n_i"
+        ]
+      },
+      "color_mixer_controll_0_blue_o": {
+        "ports": [
+          "color_mixer_controll_0/blue_o",
+          "pwm_gen_2/pwm_rate_i"
+        ]
+      },
+      "color_mixer_controll_0_green_o": {
+        "ports": [
+          "color_mixer_controll_0/green_o",
+          "pwm_gen_1/pwm_rate_i"
+        ]
+      },
+      "color_mixer_controll_0_red_o": {
+        "ports": [
+          "color_mixer_controll_0/red_o",
+          "pwm_gen_0/pwm_rate_i"
+        ]
+      },
+      "color_mixer_controll_0_status_o": {
+        "ports": [
+          "color_mixer_controll_0/status_o",
+          "status_leds"
+        ]
+      },
+      "debouncer_0_btn_o": {
+        "ports": [
+          "debouncer_0/btn_o",
+          "ilconcat_0/In0"
+        ]
+      },
+      "debouncer_1_btn_o": {
+        "ports": [
+          "debouncer_1/btn_o",
+          "ilconcat_0/In1"
+        ]
+      },
+      "debouncer_2_btn_o": {
+        "ports": [
+          "debouncer_2/btn_o",
+          "color_mixer_controll_0/limit_duty_i"
+        ]
+      },
+      "debouncer_3_btn_o": {
+        "ports": [
+          "debouncer_3/btn_o",
+          "color_mixer_controll_0/gamma_correction_i"
+        ]
+      },
+      "debouncer_4_btn_o": {
+        "ports": [
+          "debouncer_4/btn_o",
+          "edge_detect_0/signal_i"
+        ]
+      },
+      "debouncer_5_btn_o": {
+        "ports": [
+          "debouncer_5/btn_o",
+          "edge_detect_1/signal_i"
+        ]
+      },
+      "debouncer_5_btn_o1": {
+        "ports": [
+          "debouncer_6/btn_o",
+          "edge_detect_2/signal_i"
+        ]
+      },
+      "debouncer_7_btn_o": {
+        "ports": [
+          "debouncer_7/btn_o",
+          "color_mixer_controll_0/rst_pattern_i"
+        ]
+      },
+      "edge_detect_0_posedge_o": {
+        "ports": [
+          "edge_detect_0/posedge_o",
+          "color_mixer_controll_0/red_i"
+        ]
+      },
+      "edge_detect_1_posedge_o": {
+        "ports": [
+          "edge_detect_1/posedge_o",
+          "color_mixer_controll_0/green_i"
+        ]
+      },
+      "edge_detect_2_posedge_o": {
+        "ports": [
+          "edge_detect_2/posedge_o",
+          "color_mixer_controll_0/blue_i"
+        ]
+      },
+      "ilconcat_0_dout": {
+        "ports": [
+          "ilconcat_0/dout",
+          "color_mixer_controll_0/mode_i"
+        ]
+      },
+      "ilslice_0_Dout": {
+        "ports": [
+          "ilslice_0/Dout",
+          "debouncer_0/btn_i"
+        ]
+      },
+      "ilslice_1_Dout": {
+        "ports": [
+          "ilslice_1/Dout",
+          "debouncer_1/btn_i"
+        ]
+      },
+      "pwm_gen_0_pwm_o": {
+        "ports": [
+          "pwm_gen_0/pwm_o",
+          "Red_o"
+        ]
+      },
+      "pwm_gen_1_pwm_o": {
+        "ports": [
+          "pwm_gen_1/pwm_o",
+          "Green_o"
+        ]
+      },
+      "pwm_gen_2_pwm_o": {
+        "ports": [
+          "pwm_gen_2/pwm_o",
+          "Blue_o"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+set_property PACKAGE_PIN M14 [get_ports {status_leds[0]}]
+set_property PACKAGE_PIN M15 [get_ports {status_leds[1]}]
+set_property PACKAGE_PIN G14 [get_ports {status_leds[2]}]
+set_property PACKAGE_PIN D18 [get_ports {status_leds[3]}]
+set_property PACKAGE_PIN G15 [get_ports {Mode_switch[0]}]
+set_property PACKAGE_PIN P15 [get_ports {Mode_switch[1]}]
+set_property PACKAGE_PIN T16 [get_ports limit_duty_switch]
+set_property PACKAGE_PIN W13 [get_ports gamma_reduction_switch]
+set_property PACKAGE_PIN K18 [get_ports Red_btn]
+set_property PACKAGE_PIN P16 [get_ports Green_btn]
+set_property PACKAGE_PIN K19 [get_ports Blue_btn]
+set_property PACKAGE_PIN Y11 [get_ports Red_o]
+set_property PACKAGE_PIN T5 [get_ports Green_o]
+set_property PACKAGE_PIN Y12 [get_ports Blue_o]
+set_property IOSTANDARD LVCMOS33 [get_ports *]
+
+
+set_property PACKAGE_PIN Y16 [get_ports rst_current]

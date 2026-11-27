@@ -1,0 +1,184 @@
+{
+   "ActiveEmotionalView":"Grouping and No Loops",
+   "Addressing View_Layers":"/clk_wiz_0_clk_out1:false|/clk_in1_0_1:false|/reset_0_1:false|",
+   "Addressing View_ScaleFactor":"0.726015",
+   "Addressing View_TopLeft":"-419,1",
+   "Color Coded_Layers":"/clk_wiz_0_clk_out1:true|/clk_in1_0_1:true|/reset_0_1:true|",
+   "Color Coded_ScaleFactor":"0.746679",
+   "Color Coded_TopLeft":"-471,143",
+   "Default View_ScaleFactor":"0.490648",
+   "Default View_TopLeft":"-1200,-257",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_ExpandedHierarchyInLayout":"",
+   "Grouping and No Loops_Layout":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+#  -string -flagsOSRD
+preplace port port-id_clk_in1_0 -pg 1 -lvl 0 -x 0 -y 710 -defaultsOSRD
+preplace port port-id_limit_duty_switch -pg 1 -lvl 0 -x 0 -y 620 -defaultsOSRD
+preplace port port-id_gamma_reduction_switch -pg 1 -lvl 0 -x 0 -y 980 -defaultsOSRD
+preplace port port-id_Red_btn -pg 1 -lvl 0 -x 0 -y 340 -defaultsOSRD
+preplace port port-id_Green_btn -pg 1 -lvl 0 -x 0 -y 480 -defaultsOSRD
+preplace port port-id_Blue_btn -pg 1 -lvl 0 -x 0 -y 840 -defaultsOSRD
+preplace port port-id_Red_o -pg 1 -lvl 6 -x 1540 -y 360 -defaultsOSRD
+preplace port port-id_Green_o -pg 1 -lvl 6 -x 1540 -y 200 -defaultsOSRD
+preplace port port-id_Blue_o -pg 1 -lvl 6 -x 1540 -y 500 -defaultsOSRD
+preplace port port-id_rst_current -pg 1 -lvl 0 -x 0 -y 1210 -defaultsOSRD
+preplace portBus Mode_switch -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace portBus status_leds -pg 1 -lvl 6 -x 1540 -y 300 -defaultsOSRD
+preplace inst color_mixer_controll_0 -pg 1 -lvl 4 -x 1090 -y 220 -swap {2 5 0 4 8 1 3 7 6 11 9 12 10} -defaultsOSRD -pinDir clk_i left -pinY clk_i 160L -pinDir rst_n_i left -pinY rst_n_i 420L -pinBusDir mode_i left -pinBusY mode_i 20L -pinDir limit_duty_i left -pinY limit_duty_i 400L -pinDir gamma_correction_i left -pinY gamma_correction_i 720L -pinDir red_i left -pinY red_i 140L -pinDir green_i left -pinY green_i 260L -pinDir blue_i left -pinY blue_i 580L -pinDir rst_pattern_i left -pinY rst_pattern_i 440L -pinBusDir red_o right -pinBusY red_o 180R -pinBusDir green_o right -pinBusY green_o 20R -pinBusDir blue_o right -pinBusY blue_o 320R -pinBusDir status_o right -pinBusY status_o 80R
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 320 -y 660 -defaultsOSRD -pinDir reset left -pinY reset 20L -pinDir clk_in1 left -pinY clk_in1 50L -pinDir clk_out1 right -pinY clk_out1 20R -pinDir locked right -pinY locked 40R
+preplace inst ilconcat_0 -pg 1 -lvl 3 -x 780 -y 80 -defaultsOSRD -pinBusDir In0 left -pinBusY In0 20L -pinBusDir In1 left -pinBusY In1 120L -pinBusDir dout right -pinBusY dout 160R
+preplace inst ilslice_0 -pg 1 -lvl 1 -x 320 -y 40 -defaultsOSRD -pinBusDir Din left -pinBusY Din 60L -pinBusDir Dout right -pinBusY Dout 20R
+preplace inst ilslice_1 -pg 1 -lvl 1 -x 320 -y 180 -defaultsOSRD -pinBusDir Din left -pinBusY Din 20L -pinBusDir Dout right -pinBusY Dout 20R
+preplace inst debouncer_0 -pg 1 -lvl 2 -x 540 -y 40 -swap {1 2 0 3} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir btn_i left -pinY btn_i 20L -pinDir btn_o right -pinY btn_o 60R
+preplace inst debouncer_1 -pg 1 -lvl 2 -x 540 -y 180 -swap {1 2 0 3} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir btn_i left -pinY btn_i 20L -pinDir btn_o right -pinY btn_o 20R
+preplace inst debouncer_2 -pg 1 -lvl 3 -x 780 -y 600 -swap {1 2 0 3} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir btn_i left -pinY btn_i 20L -pinDir btn_o right -pinY btn_o 20R
+preplace inst debouncer_3 -pg 1 -lvl 3 -x 780 -y 920 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinDir btn_i left -pinY btn_i 60L -pinDir btn_o right -pinY btn_o 20R
+preplace inst debouncer_4 -pg 1 -lvl 2 -x 540 -y 320 -swap {1 2 0 3} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir btn_i left -pinY btn_i 20L -pinDir btn_o right -pinY btn_o 20R
+preplace inst edge_detect_0 -pg 1 -lvl 3 -x 780 -y 320 -swap {1 2 0 3 4} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir signal_i left -pinY signal_i 20L -pinDir posedge_o right -pinY posedge_o 40R -pinDir negedge_o right -pinY negedge_o 60R
+preplace inst debouncer_5 -pg 1 -lvl 2 -x 540 -y 460 -swap {1 2 0 3} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir btn_i left -pinY btn_i 20L -pinDir btn_o right -pinY btn_o 20R
+preplace inst edge_detect_1 -pg 1 -lvl 3 -x 780 -y 460 -swap {1 2 0 3 4} -defaultsOSRD -pinDir clk_i left -pinY clk_i 40L -pinDir rst_n_i left -pinY rst_n_i 60L -pinDir signal_i left -pinY signal_i 20L -pinDir posedge_o right -pinY posedge_o 20R -pinDir negedge_o right -pinY negedge_o 40R
+preplace inst debouncer_6 -pg 1 -lvl 2 -x 540 -y 700 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinDir btn_i left -pinY btn_i 140L -pinDir btn_o right -pinY btn_o 140R
+preplace inst edge_detect_2 -pg 1 -lvl 3 -x 780 -y 780 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinDir signal_i left -pinY signal_i 60L -pinDir posedge_o right -pinY posedge_o 20R -pinDir negedge_o right -pinY negedge_o 40R
+preplace inst pwm_gen_0 -pg 1 -lvl 5 -x 1390 -y 340 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinBusDir pwm_rate_i left -pinBusY pwm_rate_i 60L -pinDir pwm_o right -pinY pwm_o 20R
+preplace inst pwm_gen_1 -pg 1 -lvl 5 -x 1390 -y 180 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinBusDir pwm_rate_i left -pinBusY pwm_rate_i 60L -pinDir pwm_o right -pinY pwm_o 20R
+preplace inst pwm_gen_2 -pg 1 -lvl 5 -x 1390 -y 480 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinBusDir pwm_rate_i left -pinBusY pwm_rate_i 60L -pinDir pwm_o right -pinY pwm_o 20R
+preplace inst debouncer_7 -pg 1 -lvl 3 -x 780 -y 1150 -defaultsOSRD -pinDir clk_i left -pinY clk_i 20L -pinDir rst_n_i left -pinY rst_n_i 40L -pinDir btn_i left -pinY btn_i 60L -pinDir btn_o right -pinY btn_o 20R
+preplace netloc Din_0_1 1 0 1 220 100n
+preplace netloc btn_i_0_1 1 0 3 NJ 620 NJ 620 NJ
+preplace netloc btn_i_0_2 1 0 2 NJ 340 NJ
+preplace netloc btn_i_0_3 1 0 2 NJ 480 NJ
+preplace netloc btn_i_0_4 1 0 2 NJ 840 NJ
+preplace netloc btn_i_1_1 1 0 3 NJ 980 NJ 980 NJ
+preplace netloc clk_in1_0_1 1 0 1 NJ 710
+preplace netloc clk_wiz_0_clk_out1 1 1 4 420 640 640 720 900 160 1260
+preplace netloc clk_wiz_0_locked 1 1 4 440 660 660 740 920 180 1240
+preplace netloc color_mixer_controll_0_blue_o 1 4 1 N 540
+preplace netloc color_mixer_controll_0_green_o 1 4 1 N 240
+preplace netloc color_mixer_controll_0_red_o 1 4 1 N 400
+preplace netloc color_mixer_controll_0_status_o 1 4 2 NJ 300 NJ
+preplace netloc debouncer_0_btn_o 1 2 1 N 100
+preplace netloc debouncer_1_btn_o 1 2 1 N 200
+preplace netloc debouncer_2_btn_o 1 3 1 N 620
+preplace netloc debouncer_3_btn_o 1 3 1 N 940
+preplace netloc debouncer_4_btn_o 1 2 1 N 340
+preplace netloc debouncer_5_btn_o 1 2 1 N 480
+preplace netloc debouncer_5_btn_o1 1 2 1 N 840
+preplace netloc edge_detect_0_posedge_o 1 3 1 N 360
+preplace netloc edge_detect_1_posedge_o 1 3 1 N 480
+preplace netloc edge_detect_2_posedge_o 1 3 1 N 800
+preplace netloc ilconcat_0_dout 1 3 1 N 240
+preplace netloc ilslice_0_Dout 1 1 1 NJ 60
+preplace netloc ilslice_1_Dout 1 1 1 NJ 200
+preplace netloc pwm_gen_0_pwm_o 1 5 1 NJ 360
+preplace netloc pwm_gen_1_pwm_o 1 5 1 NJ 200
+preplace netloc pwm_gen_2_pwm_o 1 5 1 NJ 500
+preplace netloc debouncer_7_btn_o 1 3 1 940 660n
+preplace netloc btn_i_0_5 1 0 3 NJ 1210 NJ 1210 NJ
+levelinfo -pg 1 0 320 540 780 1090 1390 1540
+pagesize -pg 1 -db -bbox -sgen -210 0 1690 1270
+",
+   "Grouping and No Loops_ScaleFactor":"1.12598",
+   "Grouping and No Loops_TopLeft":"-210,474",
+   "No Loops_ScaleFactor":"0.726015",
+   "No Loops_TopLeft":"-486,3",
+   "Reduced Jogs_ExpandedHierarchyInLayout":"",
+   "Reduced Jogs_Layout":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_clk_in1_0 -pg 1 -lvl 0 -x -20 -y 90 -defaultsOSRD
+preplace port port-id_reset_0 -pg 1 -lvl 0 -x -20 -y 60 -defaultsOSRD
+preplace port port-id_limit_duty_switch -pg 1 -lvl 0 -x -20 -y 570 -defaultsOSRD
+preplace port port-id_gamma_reduction_switch -pg 1 -lvl 0 -x -20 -y 460 -defaultsOSRD
+preplace port port-id_Red_btn -pg 1 -lvl 0 -x -20 -y 710 -defaultsOSRD
+preplace port port-id_Green_btn -pg 1 -lvl 0 -x -20 -y 850 -defaultsOSRD
+preplace port port-id_Blue_btn -pg 1 -lvl 0 -x -20 -y 990 -defaultsOSRD
+preplace portBus Mode_switch -pg 1 -lvl 0 -x -20 -y 200 -defaultsOSRD
+preplace inst color_mixer_controll_0 -pg 1 -lvl 4 -x 910 -y 50 -swap {0 1 4 3 2 5 6 7 8 9 10 11} -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinBusY mode_i 480L -pinY limit_duty_i 420L -pinY gamma_correction_i 400L -pinY red_i 620L -pinY green_i 760L -pinY blue_i 900L -pinBusY red_o 20R -pinBusY green_o 40R -pinBusY blue_o 60R -pinBusY status_o 80R
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 100 -y 40 -defaultsOSRD -pinY reset 20L -pinY clk_in1 50L -pinY clk_out1 30R -pinY locked 50R
+preplace inst ilconcat_0 -pg 1 -lvl 3 -x 640 -y 510 -defaultsOSRD -pinBusY In0 20L -pinBusY In1 40L -pinBusY dout 20R
+preplace inst ilslice_0 -pg 1 -lvl 1 -x 100 -y 170 -defaultsOSRD -pinBusY Din 30L -pinBusY Dout 20R
+preplace inst ilslice_1 -pg 1 -lvl 1 -x 100 -y 280 -defaultsOSRD -pinBusY Din 20L -pinBusY Dout 50R
+preplace inst debouncer_0 -pg 1 -lvl 2 -x 340 -y 10 -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinY btn_i 60L -pinY btn_o 60R
+preplace inst debouncer_1 -pg 1 -lvl 2 -x 340 -y 150 -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinY btn_i 60L -pinY btn_o 60R
+preplace inst debouncer_2 -pg 1 -lvl 2 -x 340 -y 560 -swap {1 2 0 3} -defaultsOSRD -pinY clk_i 40L -pinY rst_n_i 60L -pinY btn_i 20L -pinY btn_o 60R
+preplace inst debouncer_3 -pg 1 -lvl 2 -x 340 -y 420 -swap {1 2 0 3} -defaultsOSRD -pinY clk_i 40L -pinY rst_n_i 60L -pinY btn_i 20L -pinY btn_o 20R
+preplace inst debouncer_4 -pg 1 -lvl 2 -x 340 -y 700 -swap {1 2 0 3} -defaultsOSRD -pinY clk_i 40L -pinY rst_n_i 60L -pinY btn_i 20L -pinY btn_o 20R
+preplace inst edge_detect_0 -pg 1 -lvl 3 -x 640 -y 650 -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinY signal_i 60L -pinY posedge_o 20R -pinY negedge_o 40R
+preplace inst debouncer_5 -pg 1 -lvl 2 -x 340 -y 840 -swap {1 2 0 3} -defaultsOSRD -pinY clk_i 40L -pinY rst_n_i 60L -pinY btn_i 20L -pinY btn_o 20R
+preplace inst edge_detect_1 -pg 1 -lvl 3 -x 640 -y 790 -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinY signal_i 60L -pinY posedge_o 20R -pinY negedge_o 40R
+preplace inst debouncer_6 -pg 1 -lvl 2 -x 340 -y 980 -swap {1 2 0 3} -defaultsOSRD -pinY clk_i 40L -pinY rst_n_i 60L -pinY btn_i 20L -pinY btn_o 20R
+preplace inst edge_detect_2 -pg 1 -lvl 3 -x 640 -y 930 -defaultsOSRD -pinY clk_i 20L -pinY rst_n_i 40L -pinY signal_i 60L -pinY posedge_o 20R -pinY negedge_o 40R
+preplace netloc clk_wiz_0_locked 1 1 3 240 -30 500J 90 N
+preplace netloc clk_wiz_0_clk_out1 1 1 3 200 -50 520J 70 N
+preplace netloc clk_in1_0_1 1 0 1 N 90
+preplace netloc reset_0_1 1 0 1 N 60
+preplace netloc ilconcat_0_dout 1 3 1 N 530
+preplace netloc Din_0_1 1 0 1 0 200n
+preplace netloc ilslice_0_Dout 1 1 1 220 70n
+preplace netloc ilslice_1_Dout 1 1 1 200 210n
+preplace netloc debouncer_1_btn_o 1 2 1 440 210n
+preplace netloc debouncer_0_btn_o 1 2 1 480 70n
+preplace netloc debouncer_2_btn_o 1 2 2 460J 470 N
+preplace netloc debouncer_3_btn_o 1 2 2 460J 450 N
+preplace netloc btn_i_0_1 1 0 2 NJ 570 200J
+preplace netloc btn_i_1_1 1 0 2 0J 450 240J
+preplace netloc debouncer_4_btn_o 1 2 1 520 710n
+preplace netloc debouncer_5_btn_o 1 2 1 440 850n
+preplace netloc debouncer_5_btn_o1 1 2 1 520 990n
+preplace netloc edge_detect_0_posedge_o 1 3 1 N 670
+preplace netloc edge_detect_1_posedge_o 1 3 1 N 810
+preplace netloc edge_detect_2_posedge_o 1 3 1 N 950
+preplace netloc btn_i_0_2 1 0 2 NJ 710 240J
+preplace netloc btn_i_0_3 1 0 2 NJ 850 200J
+preplace netloc btn_i_0_4 1 0 2 NJ 990 240J
+levelinfo -pg 1 -20 100 340 640 910 1050
+pagesize -pg 1 -db -bbox -sgen -230 -60 1050 1100
+",
+   "Reduced Jogs_ScaleFactor":"0.726015",
+   "Reduced Jogs_TopLeft":"-419,1",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_clk_in1_0 -pg 1 -lvl 0 -x -30 -y -70 -defaultsOSRD
+preplace port port-id_reset_0 -pg 1 -lvl 0 -x -30 -y -200 -defaultsOSRD
+preplace port port-id_limit_duty_switch -pg 1 -lvl 0 -x -30 -y 320 -defaultsOSRD
+preplace port port-id_gamma_reduction_switch -pg 1 -lvl 0 -x -30 -y 470 -defaultsOSRD
+preplace portBus Mode_switch -pg 1 -lvl 0 -x -30 -y 70 -defaultsOSRD
+preplace inst color_mixer_controll_0 -pg 1 -lvl 4 -x 900 -y 60 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 90 -y -190 -defaultsOSRD
+preplace inst ilconcat_0 -pg 1 -lvl 3 -x 600 -y 60 -defaultsOSRD
+preplace inst ilslice_0 -pg 1 -lvl 1 -x 90 -y 10 -defaultsOSRD
+preplace inst ilslice_1 -pg 1 -lvl 1 -x 90 -y 140 -defaultsOSRD
+preplace inst debouncer_0 -pg 1 -lvl 2 -x 330 -y -10 -defaultsOSRD
+preplace inst debouncer_1 -pg 1 -lvl 2 -x 330 -y 130 -defaultsOSRD
+preplace inst debouncer_2 -pg 1 -lvl 2 -x 330 -y 390 -defaultsOSRD
+preplace inst debouncer_3 -pg 1 -lvl 2 -x 330 -y 530 -defaultsOSRD
+preplace inst debouncer_4 -pg 1 -lvl 2 -x 330 -y 670 -defaultsOSRD
+preplace inst edge_detect_0 -pg 1 -lvl 3 -x 600 -y 620 -defaultsOSRD
+preplace inst debouncer_5 -pg 1 -lvl 2 -x 330 -y 1090 -defaultsOSRD
+preplace inst edge_detect_1 -pg 1 -lvl 3 -x 600 -y 920 -defaultsOSRD
+preplace inst debouncer_6 -pg 1 -lvl 2 -x 330 -y 1270 -defaultsOSRD
+preplace inst edge_detect_2 -pg 1 -lvl 3 -x 600 -y 1270 -defaultsOSRD
+preplace netloc clk_wiz_0_locked 1 1 3 220 -90 N -90 740
+preplace netloc clk_wiz_0_clk_out1 1 1 3 230 -100 N -100 750
+preplace netloc clk_in1_0_1 1 0 1 -10 -180n
+preplace netloc reset_0_1 1 0 1 N -200
+preplace netloc ilconcat_0_dout 1 3 1 750 30n
+preplace netloc Din_0_1 1 0 1 -10 10n
+preplace netloc ilslice_0_Dout 1 1 1 N 10
+preplace netloc ilslice_1_Dout 1 1 1 200 140n
+preplace netloc debouncer_1_btn_o 1 2 1 460 70n
+preplace netloc debouncer_0_btn_o 1 2 1 440 -10n
+preplace netloc debouncer_2_btn_o 1 2 2 450J -10 720
+preplace netloc debouncer_3_btn_o 1 2 2 430J -20 730
+preplace netloc btn_i_0_1 1 0 2 NJ 320 190J
+preplace netloc btn_i_1_1 1 0 2 NJ 470 200J
+preplace netloc debouncer_4_btn_o 1 2 1 460 640n
+preplace netloc debouncer_5_btn_o 1 2 1 430 940n
+preplace netloc debouncer_5_btn_o1 1 2 1 460 1270n
+levelinfo -pg 1 -30 90 330 600 900 1140
+pagesize -pg 1 -db -bbox -sgen -460 -390 1260 1490
+"
+}
+0
