@@ -1,0 +1,44 @@
+digraph G {
+  rankdir=LR; nodesep=0.25; ranksep=0.6;
+  node [shape=box, style="rounded,filled", fillcolor="#f2f2f2", fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9, color="#555555"];
+
+  subgraph cluster_in { label="Board inputs"; style=dashed; color="#999999"; fontname="Helvetica";
+    clk  [label="sys_clk\n125 MHz (K17)", fillcolor="#dde8f5"];
+    sw01 [label="SW1:SW0\nmode", fillcolor="#fff3d6"];
+    sw2  [label="SW2\ngamma", fillcolor="#fff3d6"];
+    sw3  [label="SW3\nduty limit", fillcolor="#fff3d6"];
+    btn  [label="BTN0 / BTN1 / BTN2\nred / green / blue", fillcolor="#fff3d6"];
+    btn3 [label="BTN3\nclear", fillcolor="#fff3d6"];
+  }
+
+  clkwiz [label="clk_wiz\n(PLL, 125 MHz)\nlocked -> rst_n", fillcolor="#dde8f5"];
+  db_sw  [label="debouncer x4"];
+  db_btn [label="debouncer x3"];
+  db_b3  [label="debouncer"];
+  edge3  [label="edge_detect x3\n(rising edge)"];
+
+  subgraph cluster_ctrl { label="color_mixer_controller"; style="rounded"; color="#4a7ab5"; fontname="Helvetica";
+    ctrl  [label="mode logic\nmanual / breathing /\ncolor wheel / candle", fillcolor="#e6eef8"];
+    hue   [label="hue_to_rgb"];
+    lfsr  [label="lfsr"];
+    gamma [label="gamma_rom x3"];
+  }
+
+  pwm [label="pwm_gen x3\n8-bit, 10 kHz"];
+
+  subgraph cluster_out { label="Board outputs"; style=dashed; color="#999999"; fontname="Helvetica";
+    ld5  [label="LD5\nRGB LED", fillcolor="#e3f3e3"];
+    ld03 [label="LD0-LD3\nbar graph", fillcolor="#e3f3e3"];
+  }
+
+  clk -> clkwiz;
+  sw01 -> db_sw; sw2 -> db_sw; sw3 -> db_sw;
+  btn -> db_btn; db_btn -> edge3; edge3 -> ctrl [label="red/green/blue_i"];
+  btn3 -> db_b3; db_b3 -> ctrl [label="rst_pattern_i"];
+  db_sw -> ctrl [label="mode_i, gamma, limit"];
+  hue -> ctrl; lfsr -> ctrl; ctrl -> gamma; gamma -> ctrl;
+  ctrl -> pwm [label="red/green/blue_o"];
+  ctrl -> ld03 [label="status_o"];
+  pwm -> ld5;
+}
