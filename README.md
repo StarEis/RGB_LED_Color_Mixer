@@ -116,26 +116,8 @@ From the routed design (`results/`):
 |PLL / BUFG|1 / 2|
 |Total on-chip power|0.221 W|
 
-**Accepted exceptions**
-
-- `TIMING-18` (missing input/output delay, 15 ports): the switches and buttons are asynchronous human inputs and the outputs drive LEDs, so these ports have no timing relationship to an external clock.
-- `ZPS7-1` (PS7 block required): this is a PL-only design that is loaded over JTAG, so the processing system is not used.
-- `report_cdc`: the design has a single clock domain. `scripts/build.tcl` writes the report to `results/cdc.rpt`.
-
 ## Hardware Test
 
+https://github.com/user-attachments/assets/a7e49eef-e079-4b50-974a-f999892a1c68
 
-## Known Limitations
 
-- LD6 (complementary color on the Z7-20) is not implemented.
-- `pwm_gen` keeps the output high while the counter is below the duty value, so a duty value of 255 gives 255/256 (99.6 %) instead of fully on.
-- The gamma script prints the table; the table is pasted into `rtl/gamma_rom.v` by hand.
-- Switch and button inputs go into the debouncers without a two-stage synchronizer.
-- The testbenches are checked on the waveform; they do not print PASS or FAIL.
-
-## Technical Report
-
-- **Passed:** all four modes, gamma correction, the 25 % duty limit, the bar graph, timing closure (WNS and WHS positive) and the no-flicker test on hardware.
-- **Not done:** LD6 complementary color.
-- **Observed limits:** maximum duty is 99.6 % (see Known Limitations).
-- **Proposed improvement:** the debouncers in the block design keep their default `G_CLK_FREQ` of 100 MHz while the clock is 125 MHz, so a 20 ms debounce window becomes 2 000 000 / 125 MHz = 16 ms. Passing `G_CLK_FREQ = 125_000_000` to each debouncer restores the 20 ms required by Project 1.
